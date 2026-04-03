@@ -1,3 +1,38 @@
-/* You can add global styles to this file, and also import other style files */
-
 @import "tailwindcss";
+
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+
+@source "../node_modules/flowbite";
+
+body{
+  font-family: "Noto Sans", sans-serif;
+}
+
+@utility container{
+  margin : 0 auto;
+
+
+}
+
+@layer components {
+  .btn-main {
+    @apply 
+      bg-green-600 
+      py-2 
+      px-5 
+      border 
+      border-gray-300 
+      rounded-[5px] 
+      text-white 
+      cursor-pointer
+      transition-colors 
+      duration-500 
+      hover:bg-green-700
+      disabled:cursor-not-allowed
+      disabled:bg-gray-300;
+  }
+  .card{
+    @apply border border-gray-200   shadow rounded p-2 ;
+  }
+}
